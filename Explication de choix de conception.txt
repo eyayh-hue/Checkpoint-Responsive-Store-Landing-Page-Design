@@ -1,0 +1,12 @@
+
+
+Thème Visuel : L'interface adopte une esthétique douce et "kawaii" en utilisant des couleurs pastel, notamment des nuances de rose (#ff6b81, #ffeef2, #ffb6c1) associées à un fond blanc cassé (#fffcfd).  
+
+
+Typographie : L'intégration de la police Nunito (arrondie et sans empattement) renforce l'aspect moderne, amical et lisible de la boutique.  
+
+
+Structure et Mise en page : L'architecture repose fortement sur CSS Flexbox pour aligner les éléments de la navigation et créer une grille de produits fluide (flex-wrap: wrap) qui s'adapte à l'écran. Le code HTML s'appuie sur des balises sémantiques (<header>, <nav>, <section>, <footer>) pour une structure propre.  
+
+
+Expérience Utilisateur (UX) : La barre de navigation reste visible en haut de l'écran lors du défilement (position: sticky). Des micro-interactions, comme le soulèvement des cartes produits (transform: translateY(-8px)) et l'accentuation des ombres au survol, dynamisent la navigation. 
