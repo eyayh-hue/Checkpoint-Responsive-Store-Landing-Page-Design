@@ -1,0 +1,226 @@
+/* Importation de la police Google Fonts (Nunito) */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap');
+
+/* Réinitialisation de base pour garantir un rendu uniforme sur tous les navigateurs */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Styles globaux du corps de la page */
+body {
+  font-family: 'Nunito', sans-serif;
+  color: #4a4a4a;
+  background-color: #fffcfd; 
+  line-height: 1.6;
+}
+
+/* Suppression des styles par défaut des liens et listes */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* --- BARRE DE NAVIGATION --- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.2);
+  /* Maintient la navbar en haut de l'écran lors du défilement */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ff6b81;
+}
+
+/* Masqué par défaut sur desktop */
+.navbar-toggler {
+  display: none; 
+}
+
+.navbar-nav {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: #ff9eaa;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff6b81;
+}
+
+/* --- SECTION HERO (Accueil) --- */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 96px 32px;
+  /* Dégradé de fond doux */
+  background: linear-gradient(135deg, #ffeef2, #ffd6e0);
+  gap: 24px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #d6305a;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 19.2px;
+  color: #6a4a55;
+}
+
+/* Bouton d'action principal */
+.btn-pink {
+  background-color: #ff6b81;
+  color: #fff;
+  padding: 12.8px 32px;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 17.6px;
+  box-shadow: 0 4px 15px rgba(255, 107, 129, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-pink:hover {
+  background-color: #ff4760;
+  /* Léger soulèvement au survol */
+  transform: translateY(-2px);
+}
+
+/* --- CONTENEUR GLOBAL --- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 16px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-4 {
+  margin-bottom: 40px;
+  color: #d6305a;
+  font-weight: 800;
+  font-size: 32px;
+}
+
+/* --- SECTION PRODUITS (Grille Flexbox) --- */
+.products-container {
+  display: flex;
+  flex-wrap: wrap; /* Permet aux cartes de passer à la ligne si l'écran est petit */
+  justify-content: center;
+  gap: 32px;
+}
+
+/* Cartes individuelles de produits */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px; /* La carte grandit/rétrécit, avec une base de 250px */
+  max-width: 280px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(255, 182, 193, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effet d'élévation et d'ombre dynamique au survol */
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(255, 182, 193, 0.3);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* Garde les proportions de l'image sans la déformer */
+  border-radius: 15px;
+  margin-bottom: 16px;
+  border: 2px solid #ffeef2;
+}
+
+.product-card h3 {
+  color: #ff6b81;
+  font-size: 20.8px;
+  margin-bottom: 12.8px;
+  text-align: center;
+}
+
+.product-card p {
+  font-size: 15.2px;
+  color: #7a7a7a;
+  text-align: center;
+  margin-bottom: 24px;
+  flex-grow: 1; /* Pousse le bouton vers le bas si le texte est court */
+}
+
+/* Bouton d'achat dans les cartes */
+.product-card button {
+  background-color: #ffb6c1;
+  color: #fff;
+  border: none;
+  padding: 12.8px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  margin-top: auto; /* Force le bouton tout en bas de la carte */
+}
+
+.product-card button:hover {
+  background-color: #ff6b81;
+}
+
+/* --- PIED DE PAGE --- */
+.footer {
+  background-color: #ffeef2;
+  padding: 32px 16px;
+  color: #ff6b81;
+  font-weight: 600;
+}
+
+/* --- RESPONSIVE DESIGN (Mobiles & Tablettes) --- */
+@media (max-width: 768px) {
+  /* Réorganisation de la navbar en colonne pour les petits écrans */
+  .navbar {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+  
+  .navbar-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  /* Réduction de la taille du titre principal */
+  .hero h1 {
+    font-size: 32px;
+  }
+}
